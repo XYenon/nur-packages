@@ -1,7 +1,7 @@
 {
   lib,
   stdenv,
-  fetchFromCodeberg,
+  fetchFromForgejo,
   wrapQtAppsHook,
   cmake,
   pkg-config,
@@ -39,7 +39,8 @@ stdenv.mkDerivation {
   pname = "kazv";
   version = "0.7.0-unstable-2026-11-05";
 
-  src = fetchFromCodeberg {
+  src = fetchFromForgejo {
+    domain = "r.lily-is.land";
     owner = "the-kazv-project";
     repo = "kazv";
     fetchSubmodules = true;
