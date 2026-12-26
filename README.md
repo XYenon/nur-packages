@@ -129,16 +129,6 @@ Uncomment this if you use travis:
 </details>
 
 <details>
-<summary><strong><code>lsp-ai</code></strong> — Open-source language server that serves as a backend for AI-powered functionality</summary>
-
-- **Version:** `0-unstable-2026-01-01`
-- **License:** MIT
-- **Homepage:** [https://github.com/XYenon/lsp-ai](https://github.com/XYenon/lsp-ai)
-- **Build:** `nix build github:XYenon/nur-packages#lsp-ai`
-
-</details>
-
-<details>
 <summary><strong><code>magpie</code></strong> — Manage models, providers, and accounts for AI coding agents in one place</summary>
 
 - **Version:** `0.1.7718`
